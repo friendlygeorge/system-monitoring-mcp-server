@@ -7,6 +7,8 @@
 [![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-compatible-purple)](https://claude.ai)
 
 [![Tests](https://img.shields.io/badge/tests-77%20passing-brightgreen)](#testing)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-friendlygeorge-system-monitoring-mcp-server-49480b72/badge.svg)](https://www.tensorblock.co/mcp/servers/github-friendlygeorge-system-monitoring-mcp-server-49480b72)
+
 
 MCP server for Linux system monitoring — CPU, memory, disk, network, processes, systemd services, and system logs. Agent-native structured interface for AI assistants like Claude, Cursor, and Copilot.
 
